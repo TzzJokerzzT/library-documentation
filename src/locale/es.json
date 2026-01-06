@@ -1,0 +1,24 @@
+{
+  "header": {
+    "home": "Inicio",
+    "features": "Características",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse"
+  },
+  "sidebar": {
+    "title": "Biblioteca de Componentes"
+  },
+  "routes": {
+    "button": "Botón",
+    "coreComponents": "Componentes Principales",
+    "animationComponents": "Componentes de Animación"
+  },
+  "components": {
+    "button": {
+      "label": "Hola"
+    }
+  }
+}

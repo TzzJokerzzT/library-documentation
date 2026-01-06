@@ -1,0 +1,26 @@
+{
+  "header": {
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "sidebar": {
+    "title": "Component Library"
+  },
+  "routes": {
+    "button": "Button",
+    "coreComponents": "Core Components",
+    "animationComponents": "Animation Components"
+  },
+  "components": {
+    "button": {
+      "title": "Button Component",
+      "description": "Explore the versatile Button component with various styles, sizes, and functionalities to enhance your user interface.",
+      "label": "Hello"
+    }
+  }
+}

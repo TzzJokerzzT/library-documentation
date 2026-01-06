@@ -1,0 +1,144 @@
+@import 'tailwindcss';
+@import '@lzzjokerzzl/react-ui-components/styles';
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-scrollbar: hide;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+html,
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  min-width: 100vw;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+}
+
+@theme {
+  /* Primary brand colors */
+  --color-primary: #155dfc;
+  --color-secondary: #6b7280;
+  --color-danger: #dc2626;
+  --color-success: #1ddd64;
+  --color-primary-hover: #033cbf;
+  --color-secondary-hover: #4b5563;
+  --color-danger-hover: #861212;
+  --color-success-hover: #179f50;
+
+  /* HeroUI/NextUI semantic colors */
+  --color-default: #71717a;
+  --color-default-50: #fafafa;
+  --color-default-100: #f4f4f5;
+  --color-default-200: #e4e4e7;
+  --color-default-300: #d4d4d8;
+  --color-default-400: #a1a1aa;
+  --color-default-500: #71717a;
+  --color-default-600: #52525b;
+  --color-default-700: #3f3f46;
+  --color-default-800: #27272a;
+  --color-default-900: #18181b;
+  --color-default-foreground: #ffffff;
+
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #155dfc;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary-50: #f8fafc;
+  --color-secondary-100: #f1f5f9;
+  --color-secondary-200: #e2e8f0;
+  --color-secondary-300: #cbd5e1;
+  --color-secondary-400: #94a3b8;
+  --color-secondary-500: #6b7280;
+  --color-secondary-600: #475569;
+  --color-secondary-700: #334155;
+  --color-secondary-800: #1e293b;
+  --color-secondary-900: #0f172a;
+  --color-secondary-foreground: #ffffff;
+
+  --color-success-50: #f0fdf4;
+  --color-success-100: #dcfce7;
+  --color-success-200: #bbf7d0;
+  --color-success-300: #86efac;
+  --color-success-400: #4ade80;
+  --color-success-500: #1ddd64;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+  --color-success-800: #166534;
+  --color-success-900: #14532d;
+  --color-success-foreground: #ffffff;
+
+  --color-warning: #f59e0b;
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #fcd34d;
+  --color-warning-400: #fbbf24;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+  --color-warning-800: #92400e;
+  --color-warning-900: #78350f;
+  --color-warning-foreground: #ffffff;
+
+  --color-danger-50: #fef2f2;
+  --color-danger-100: #fee2e2;
+  --color-danger-200: #fecaca;
+  --color-danger-300: #fca5a5;
+  --color-danger-400: #f87171;
+  --color-danger-500: #dc2626;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+  --color-danger-800: #991b1b;
+  --color-danger-900: #7f1d1d;
+  --color-danger-foreground: #ffffff;
+
+  /* Content and foreground colors */
+  --color-content1: #ffffff;
+  --color-content2: #f4f4f5;
+  --color-content3: #e4e4e7;
+  --color-content4: #d4d4d8;
+
+  --color-foreground: #11181c;
+  --color-foreground-50: #ffffff;
+  --color-foreground-100: #fafafa;
+  --color-foreground-200: #f4f4f5;
+  --color-foreground-300: #e4e4e7;
+  --color-foreground-400: #a1a1aa;
+  --color-foreground-500: #71717a;
+  --color-foreground-600: #52525b;
+  --color-foreground-700: #3f3f46;
+  --color-foreground-800: #27272a;
+  --color-foreground-900: #18181b;
+
+  /* Divider colors */
+  --color-divider: #e4e4e7;
+
+  /* Focus colors */
+  --color-focus: #155dfc;
+}
