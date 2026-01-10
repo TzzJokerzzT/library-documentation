@@ -5,7 +5,7 @@
     "": {
       "name": "library-documentation",
       "dependencies": {
-        "@lzzjokerzzl/react-ui-components": "^1.4.1",
+        "@lzzjokerzzl/react-ui-components": "^1.4.7",
         "@tailwindcss/postcss": "^4.1.18",
         "i18next": "^25.7.3",
         "postcss": "^8.5.6",
@@ -15,6 +15,7 @@
         "react-i18next": "^16.5.1",
         "react-router": "^7.11.0",
         "tailwindcss": "^4.1.18",
+        "zustand": "^5.0.9",
       },
       "devDependencies": {
         "@eslint/js": "^9.39.1",
@@ -129,7 +130,7 @@
 
     "@leichtgewicht/ip-codec": ["@leichtgewicht/ip-codec@2.0.5", "", {}, "sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw=="],
 
-    "@lzzjokerzzl/react-ui-components": ["@lzzjokerzzl/react-ui-components@1.4.1", "", { "dependencies": { "framer-motion": "^12.23.24", "tailwind-merge": "^3.3.1", "tailwind-variants": "^3.1.1" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0", "react-router": ">=6.0.0" }, "optionalPeers": ["react-router"] }, "sha512-l8zJWNw1SLQ0mCTjjaFEH0R4F0M0d6CfDttGmCNniQQs53mGsunZEO5bKcaj/o8je8QEY6Y22qdtR2QiBFn7Rw=="],
+    "@lzzjokerzzl/react-ui-components": ["@lzzjokerzzl/react-ui-components@1.4.7", "", { "dependencies": { "framer-motion": "^12.23.24", "tailwind-merge": "^3.3.1", "tailwind-variants": "^3.1.1" }, "peerDependencies": { "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0", "react-router": ">=6.0.0" }, "optionalPeers": ["react-router"] }, "sha512-Q8baa8oong4biAkB/QUH7yLEn8Lcc3s/1KVYadKL+rUAsUwbl9bjYfAP8g06EkhO9sZGu0ZpVXmdCDd12I2yXQ=="],
 
     "@module-federation/error-codes": ["@module-federation/error-codes@0.22.0", "", {}, "sha512-xF9SjnEy7vTdx+xekjPCV5cIHOGCkdn3pIxo9vU7gEZMIw0SvAEdsy6Uh17xaCpm8V0FWvR0SZoK9Ik6jGOaug=="],
 
@@ -894,6 +895,8 @@
     "zod": ["zod@4.3.4", "", {}, "sha512-Zw/uYiiyF6pUT1qmKbZziChgNPRu+ZRneAsMUDU6IwmXdWt5JwcUfy2bvLOCUtz5UniaN/Zx5aFttZYbYc7O/A=="],
 
     "zod-validation-error": ["zod-validation-error@4.0.2", "", { "peerDependencies": { "zod": "^3.25.0 || ^4.0.0" } }, "sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ=="],
+
+    "zustand": ["zustand@5.0.9", "", { "peerDependencies": { "@types/react": ">=18.0.0", "immer": ">=9.0.6", "react": ">=18.0.0", "use-sync-external-store": ">=1.2.0" }, "optionalPeers": ["@types/react", "immer", "react", "use-sync-external-store"] }, "sha512-ALBtUj0AfjJt3uNRQoL1tL2tMvj6Gp/6e39dnfT6uzpelGru8v1tPOGBzayOWbPJvujM8JojDk3E1LxeFisBNg=="],
 
     "@babel/core/semver": ["semver@6.3.1", "", { "bin": { "semver": "bin/semver.js" } }, "sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA=="],
 

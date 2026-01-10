@@ -25,6 +25,7 @@ export default defineConfig({
       '@/assets': path.resolve(__dirname, 'src/assets'),
       '@/routes': path.resolve(__dirname, 'src/routes'),
       '@/sections': path.resolve(__dirname, 'src/sections'),
+      '@/store': path.resolve(__dirname, 'src/store'),
       '@/share': path.resolve(__dirname, 'src/share'),
       '@/locale': path.resolve(__dirname, 'src/locale'),
     },

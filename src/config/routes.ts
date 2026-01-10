@@ -4,6 +4,8 @@ import i18n from '../locale/i18n';
 import { ComponentIcon } from '../assets/icons/ComponentIcon';
 import ButtonPage from '../pages/ButtonPage';
 import CardPage from '@/pages/CardPage';
+import ToastPage from '@/pages/ToastPage';
+import TablePage from '@/pages/TablePage';
 
 export const allRoutes: Route[] = [
   // Core Components
@@ -19,6 +21,22 @@ export const allRoutes: Route[] = [
     path: '/card',
     element: CardPage,
     label: 'Card',
+    icon: createElement(ComponentIcon),
+    category: 'core',
+    exact: true,
+  },
+  {
+    path: '/toast',
+    element: ToastPage,
+    label: 'Toast',
+    icon: createElement(ComponentIcon),
+    category: 'core',
+    exact: true,
+  },
+  {
+    path: '/table',
+    element: TablePage,
+    label: 'Table',
     icon: createElement(ComponentIcon),
     category: 'core',
     exact: true,

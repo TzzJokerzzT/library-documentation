@@ -25,6 +25,16 @@ body {
   scroll-behavior: smooth;
 }
 
+body {
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
 @media (prefers-reduced-motion) {
   html,
   body {
@@ -141,4 +151,14 @@ body {
 
   /* Focus colors */
   --color-focus: #155dfc;
+}
+
+/* Hide scrollbar but keep functionality */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
 }

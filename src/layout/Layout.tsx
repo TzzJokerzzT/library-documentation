@@ -14,8 +14,8 @@ function Layout({ children }: { children: ReactNode }) {
       <div className="flex flex-1 overflow-hidden">
         {isOpen && <Navbar />}
 
-        <main className="flex flex-col items-center flex-1 overflow-y-auto transition-all duration-200 scrollbar-hide">
-          <div className="w-[60%] px-4 py-8 bg-gray-50 dark:bg-gray-900 transition-colors duration-200">
+        <main className="flex xl:mx-[25%] flex-col items-center flex-1 overflow-y-auto hide-scrollbar transition-all duration-200">
+          <div className="w-full px-4 py-8bg-gray-50 dark:bg-gray-900 transition-colors duration-200">
             <FadeContainer
               key={location.pathname}
               trigger="immediate"
